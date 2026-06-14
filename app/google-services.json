@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891242607409",
+    "project_id": "nutrilink-75904",
+    "storage_bucket": "nutrilink-75904.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891242607409:android:280cd037a40ac5d543f610",
+        "android_client_info": {
+          "package_name": "com.example.a210041_aleeyazahiraa_drnazatul_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdgC9CV7bVWb7EXDBXFPO3xrThmQlfExU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
